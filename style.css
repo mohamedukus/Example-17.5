@@ -1,0 +1,20 @@
+ 
+
+.link1 {
+  background-position: -25px -30px;
+}
+
+.link2 {
+  background-position: -70px -350px;
+  background-size: 330px;
+}
+
+.link3 {
+  background-position: -25px -480px;
+}
+
+a:hover {
+  opacity: 0.9;
+  background-position-x: -30px;
+  transition: all 1s;
+}
